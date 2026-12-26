@@ -67,6 +67,141 @@ KNOWLEDGE = [
      "An AI agent is an LLM plus tools plus a loop: it plans, calls tools "
      "(calculator, search, code), checks results, and continues until the "
      "goal is done. Pavan's ai-chatbot tools.py is a first example."),
+    ("narrow ai broad ai self driving gps",
+     "Narrow AI does one specific task. Broad AI combines many Narrow AI "
+     "systems. Example: a self-driving car Broad AI combines GPS location, "
+     "computer vision, braking and steering narrow systems."),
+    ("augmented intelligence human control",
+     "Augmented intelligence means AI helps humans and humans stay in "
+     "control and make final decisions. IBM focuses on augmenting human "
+     "intelligence, not replacing it."),
+    ("ai predict patterns",
+     "One word for what AI does: predict. AI learns patterns from data and "
+     "predicts outcomes: classification, regression and recommendations."),
+    ("three eras computing tabulation programming ai",
+     "IBM three eras: Tabulation sorted data into structures for insight; "
+     "Programming followed coded instructions and handled multiple tasks; "
+     "Era of AI learns patterns, predicts, and scales across industries. "
+     "Deep Blue chess, self-driving desert robot and Watson Jeopardy are "
+     "AI-era milestones."),
+    ("structured semi-structured unstructured data",
+     "Structured data fits rows and columns, like spreadsheets and flight "
+     "schedules. Semi-structured data uses tags or metadata, like JSON or "
+     "email headers. Unstructured data has no fixed structure: text, "
+     "images, audio, video and social posts. About 80% of world data is "
+     "unstructured."),
+    ("machine learning dark data probabilistic",
+     "Machine learning analyzes unstructured and dark data quickly by "
+     "searching many factor combinations. It gives probabilistic answers "
+     "with confidence levels, not only binary yes/no decisions, so humans "
+     "can decide in complex cases like medical treatment."),
+    ("supervised unsupervised reinforcement learning",
+     "Supervised learning uses labeled data for classification and "
+     "regression. Unsupervised learning finds patterns in unlabeled data, "
+     "like clustering and recommendations. Reinforcement learning learns "
+     "by trial and error with rewards, like AlphaGo."),
+    ("narrow broad general ai levels",
+     "Narrow AI does one task, like Netflix recommendations. Broad AI "
+     "combines related Narrow systems across a business process. General "
+     "AI would perform any intellectual task a human can; it is a future "
+     "level, not today's normal AI."),
+    ("ai everywhere instrumented planet",
+     "AI everywhere means AI entering all industries, improving "
+     "productivity and creating opportunities. An instrumented planet "
+     "uses billions of sensors to improve safety, sustainability and "
+     "security."),
+    ("nlp natural language processing corpus tokens",
+     "NLP helps computers understand and manipulate spoken and written "
+     "human language. A corpus is the text collection used for learning. "
+     "Preprocessing includes sentence segmentation, tokenization into "
+     "tokens, stemming, lemmatization, part-of-speech tagging and named "
+     "entity recognition."),
+    ("project debater rebuttal cognitive ai",
+     "IBM Project Debater showed NLP arguing from a corpus. In debate, "
+     "listening and rebuttal matter: understand the opponent, respond to "
+     "their points, then summarize and close. Cognitive AI functions are "
+     "understand, reason, learn and interact."),
+    ("sentiment emotion classification nlp",
+     "Sentiment analysis classifies text as positive, negative or neutral "
+     "and measures strength. Emotion detection identifies feelings like "
+     "anger or joy and can escalate a frustrated customer to a human. "
+     "Classification sorts items into categories by learning from examples."),
+    ("chatbot intent entity dialog frontend backend",
+     "A chatbot frontend is the messaging channel users see. Backend NLU "
+     "finds intent, meaning the user's purpose, and entities, key noun "
+     "details. Dialog management controls conversation flow; generation "
+     "creates the reply. Chatbots work best for FAQs and limited domains."),
+    ("computer vision cnn gan facial recognition",
+     "Computer vision lets AI interpret images. A CNN identifies patterns "
+     "and features in small image parts for classification, X-ray analysis, "
+     "stop-sign detection and facial recognition. A GAN uses a generator "
+     "against a discriminator to create realistic images."),
+    ("classical machine learning decision tree linear logistic regression",
+     "Classical ML: decision trees use yes/no splits; linear regression "
+     "predicts continuous numbers like house price or salary; logistic "
+     "regression uses sigmoid 0 to 1 for binary likelihood like purchase "
+     "or pass. Classical ML is faster, needs less data, easier interpret."),
+    ("neural network perceptron hidden layer weights deep learning",
+     "Neural networks inspired by human brain neurons. Perceptron flow: "
+     "input layer to hidden layers where activation algorithms fire, then "
+     "output layer. Weights show importance. Deep learning uses many "
+     "hidden layers, excels large unstructured images/text, needs big "
+     "data and compute."),
+    ("generative ai vae gan autoregressive limitations",
+     "Generative AI creates new original content from prompt/data: text, "
+     "image, music, code. Model types include VAEs, GANs and "
+     "autoregressive models. IBM limitations listed: lack of originality "
+     "and bias in generated content; also verify accuracy in practice."),
+    ("future ai quantum personalization instrumented planet general",
+     "Future AI trends: quantum computing, personalization, AI everywhere "
+     "across industries, instrumented planet sensors improving Earth "
+     "safety sustainability security, and General AI likely 2050 beyond."),
+    ("watson studio autoai project asset catalog storage",
+     "IBM Watson Studio IDE is integrated development environment. Workflow: "
+     "provision database Cloud Object Storage first, create project, add CSV "
+     "as asset, preview training data, use Catalog AI/ML, associate Machine "
+     "Learning service, AutoAI experiment. Dashboard displays results; "
+     "collaborative environment helps teams."),
+    ("confusion matrix holdout binary classification notebook",
+     "Binary classification predicts two options risk/no risk. Holdout data "
+     "is testing data. Confusion matrix labels depend positive class; in IBM "
+     "loan example No Risk predicted+observed was true positive. Save model "
+     "continue additional data; save Jupyter notebook edit code/algorithms "
+     "and use different dataset. Notebook first view-only, editable saved "
+     "notebook not trusted until trust."),
+    ("ai ethics fairness robustness explainability transparency privacy pillars",
+     "IBM AI ethics five pillars fairness robustness explainability "
+     "transparency privacy. AI ethics multidisciplinary field optimize "
+     "beneficial impact reduce adverse. Fairness minimize unwanted bias, "
+     "systematic error unfair outcomes, privileged favorable unprivileged "
+     "less favorable. Protected attributes race age sex ethnicity."),
+    ("adversarial robustness poisoning evasion attack training",
+     "Robust AI withstands intentional unintentional interference, handles "
+     "malicious attacks without unintentional harm, accurate despite bogus "
+     "data. Adversarial examples poisoning and evasion. Poisoning training "
+     "phase: update features labels, modify architecture parameters logic, "
+     "inject malicious training samples."),
+    ("explainability interpretability transparency governance roles",
+     "Explainability anyone describe prediction recommendation, everyday "
+     "people understand how why. Interpretability degree observer understands "
+     "cause decision, clear flow. Explanations change by persona; doctors "
+     "need both. Transparency disclosing data design model evaluation "
+     "deployment, trustworthy transparent, share who access what collected. "
+     "Data roles Model Lead Data Scientist Data Engineer; design Model Lead "
+     "Business Owner; deployment AI Ops; algorithms Model team."),
+    ("privacy personal sensitive information membership inference controls",
+     "Personal information name postal employer home address; favorite color "
+     "not PI. Sensitive SPI protest arrest. Membership inference determines "
+     "person in training set. Data minimization collect only needed, no "
+     "mailing address. Differential privacy random noise training reduce "
+     "individual impact. Before deploy IBM controls differential privacy "
+     "model anonymization."),
+    ("ai jobs roles business intelligence nlp engineer skills industries",
+     "AI job landscape most industries hiring AI professionals. Business "
+     "intelligence developer analyzes complex data business market trends "
+     "increase profitability. NLP engineer human language voice assistants "
+     "speech recognition. Workplace skills communication teamwork; advanced "
+     "technical Python TensorFlow machine learning."),
 ]
 
 QUIZ = [
